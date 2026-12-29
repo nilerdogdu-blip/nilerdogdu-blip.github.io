@@ -47,3 +47,12 @@ Bu proje, Sakarya Üniversitesi'ndeki eğitim hayatım boyunca edindiğim akadem
 Sakarya Üniversitesi  
 İktisat – Anadal  
 Ekonometri – Çift Anadal
+## Ekran Görüntüleri
+
+### Masaüstü Görünümü
+
+<img src="desktop.webp.webp" alt="Masaüstü görünümü" width="900">
+
+### Mobil Görünüm
+
+<img src="mobile.webp" alt="Mobil görünüm" width="300">
